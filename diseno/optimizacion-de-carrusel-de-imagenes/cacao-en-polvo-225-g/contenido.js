@@ -2,7 +2,7 @@
 const entrega = {
   marca: "Más Vida Superfoods",
   producto: "Cacao en Polvo Orgánico 225 g",
-  fecha: "17 de diciembre de 2026",
+  fecha: "18 de diciembre de 2026",
   claveComentarios: "masvida-cacao-225-optimizacion-carrusel",
   comparaciones: [
     {
