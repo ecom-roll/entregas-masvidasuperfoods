@@ -66,6 +66,7 @@ entrega.comparaciones.forEach((fila, indice) => {
     if (!texto) continue;
     const nota = elemento("div", "");
     if (etiqueta === "Otro respaldo") nota.dataset.fuente = "";
+    if (etiqueta === "Para confirmar") nota.dataset.confirmar = "";
     nota.append(elemento("dt", etiqueta), elemento("dd", texto));
     notas.append(nota);
   }
