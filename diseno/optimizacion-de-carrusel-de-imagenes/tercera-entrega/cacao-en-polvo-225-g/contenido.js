@@ -33,7 +33,7 @@ const entrega = {
       ],
       "cambio": "Sumamos “Superfood” y “Contiene antioxidantes” al principio de la lista, con los mismos íconos que el resto.",
       "explicacion": "La duda que más se repite en las reseñas es si el cacao es puro o viene mezclado. Esta imagen lo responde de entrada.",
-      "confirmar": "¿La etiqueta del Cacao dice que contiene antioxidantes, como la del Chocovida? Si es así, lo sumamos tal como figura en la bolsa.",
+      "confirmar": "Tomamos “antioxidantes” de la ficha técnica del Cacao. Si la etiqueta de la bolsa lo dice con otras palabras, lo ajustamos para que coincida.",
       "anteriorAncla": "imagen-2"
     },
     {
